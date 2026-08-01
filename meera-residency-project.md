@@ -247,12 +247,12 @@ The old embedded base64 PDF-plan image (~650KB) was removed from the hero sectio
 ---
 
 ## What Still Needs To Be Done
-- [ ] **Diagnose/confirm the GitHub Pages data issue** — client reported the live site "not showing proper data." Prime suspect (see Recent Updates #1) was the drifted `plot-status.json`, now fixed locally — needs to be re-pushed and re-verified on the live URL. Still need the actual GitHub Pages URL to confirm the fix resolved it, and to rule out other causes (wrong file path/casing, CDN cache delay — see "Publishing Plot Status Updates" below).
+- [x] **Hosting** — LIVE at meeraresidency.sahyoghub.com via Cloudflare Pages, repo https://github.com/vimaljkasp/meera-residency. This SUPERSEDES the original plan below of the client self-hosting on their own GitHub Pages account — Sahyog Hub now hosts and maintains this site directly.
+- [x] **Analytics** — Cloudflare Web Analytics enabled (automatic setup, zone-wide, zero code changes).
+- [ ] **UNRESOLVED sold-plot count**: the live site currently shows 10 sold plots. Both `index.html`'s baked-in defaults and `plot-status.json` agree with each other (verified — no technical drift bug right now), but the original data-drift diagnosis (see Recent Updates #1) described 17 as the correct count. Need to confirm with the client which number reflects real-world sales before touching `plot-status.json` again — do NOT guess/edit this without client confirmation, since it's a live sales site.
 - [ ] **Form backend** — currently the enquiry form only opens WhatsApp with a pre-filled message; there's no email/CRM capture. Consider a form service (Formspree, EmailJS) if a record of every enquiry (not just ones sent via WhatsApp) is wanted.
 - [ ] **Real photography** — hero no longer shows the PDF plan image at all (removed); could add actual site renders / drone photos when available.
 - [ ] **RERA number** — add when available (currently showing RAJKAJ ref only).
-- [ ] **Analytics** — add Google Analytics or similar.
-- [ ] **Hosting** — repo decided to be **public**, hosted on **GitHub Pages** (see below); still needs to actually be set up/pushed (client is handling the GitHub side manually).
 
 **Done, previously listed here as TODO:** Google Maps embed ✓, WhatsApp CTA (both the floating button and the form-submit integration) ✓.
 
